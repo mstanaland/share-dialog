@@ -1,0 +1,6 @@
+/* 
+ * CSS Layer Order Declaration
+ * This must be loaded BEFORE any styles are placed in these layers
+ * to ensure proper cascade priority.
+ */
+@layer reset, base, priority1, priority2, priority3, priority4, components;
